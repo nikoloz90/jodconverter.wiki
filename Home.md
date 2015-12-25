@@ -1,5 +1,4 @@
-` SigarProcessManager sigarProcessManager = new SigarProcessManager();
-        officeManager = new DefaultOfficeManagerConfiguration()
+`  officeManager = new DefaultOfficeManagerConfiguration()
                 .setConnectionProtocol(OfficeConnectionProtocol.SOCKET)
                 .setOfficeHome(officeHome)
                 .setPortNumbers(portNumbers)
