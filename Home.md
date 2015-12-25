@@ -1,4 +1,4 @@
- SigarProcessManager sigarProcessManager = new SigarProcessManager();
+` SigarProcessManager sigarProcessManager = new SigarProcessManager();
         officeManager = new DefaultOfficeManagerConfiguration()
                 .setConnectionProtocol(OfficeConnectionProtocol.SOCKET)
                 .setOfficeHome(officeHome)
@@ -6,4 +6,4 @@
                 .setProcessManager(sigarProcessManager)
                 .setWorkDir(new File(officeWorkDir))
                 .setTemplateProfileDir(new File(officeTemplateDir))
-                .buildOfficeManager();
+                .buildOfficeManager();`
